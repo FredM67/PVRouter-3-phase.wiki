@@ -8,7 +8,7 @@ Il convient donc d'étalonner chaque ligne de mesure afin que la somme finale so
 # Principe de base
 Cet étalonnage peut être réalisé selon plusieurs méthodes, selon que l'on possède ou non certains appareils de mesure (ampèremètre, wattmètre, voltmètre).
 
-# Méthode avec le compteur de distribution
+## Méthode avec le compteur de distribution
 Cette méthode ne nécessite aucun appareil de mesure, mais n'est pas la rapide à réaliser.
 
 La plupart des compteurs génèrent un flux d'impulsions optiques pour montrer le taux auquel l'énergie est consommée. En installant une pince ampèremétrique (CT, pour Current Transformer) autour de l'un des câbles d'alimentation entrants et en exécutant le logiciel approprié sur le matériel testé, un flux similaire d'impulsions optiques peut être généré.
