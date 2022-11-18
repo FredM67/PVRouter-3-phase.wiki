@@ -29,9 +29,8 @@ Exemple:
 * phase L3 => consommation de 500W       => + 500
 * Puissance calculée par le compteur tri => - 500 => on a 500W de surplus
 
-Je disais plus haut que les installations de production électrique supérieures à 6kWc nécessitent un raccordement en triphasé, sachant qu'il est interdit d'injecter plus de 6kVA sur une même phase.
-L'exemple l'illustre parfaitement. Sur la phase L2, si j'avais une installation de 7kWc, qui plus est sans aucune consommation (cela est courant, selon la répartition des appareils sur chacune des phases),
-alors on aurait potentiellement une injection de 7kW... interdit ! D'où la nécessité dans ce cas d'un raccordement triphasé ET du branchement du système de production sur au moins 2 phases.
+Je disais plus haut que les installations de production électrique supérieures à 6kWc nécessitent un raccordement en triphasé, sachant qu'il est interdit d'injecter plus de 6kVA sur une même phase.  
+L'exemple l'illustre parfaitement. Sur la phase L2, si j'avais une installation de 7kWc, qui plus est sans aucune consommation (cela est courant, selon la répartition des appareils sur chacune des phases), alors on aurait potentiellement une injection de 7kW... interdit ! D'où la nécessité dans ce cas d'un raccordement triphasé ET du branchement du système de production sur au moins 2 phases.
 
 En restant focaliser sur le fonctionnement d'un compteur triphasé, on en conclut donc que le type de raccordement au réseau est une caractéristique principale qui va déterminer ce que l'on peut installer/utiliser derrière en matière de consommateurs ainsi que producteurs.
 Pour faire une image, si je fais des fondations pour une maison, je ne pourrai pas construire un immeuble dessus, par contre si je fais des fondations pour un immeuble, je pourrai construire un immeuble ou une maison dessus.
