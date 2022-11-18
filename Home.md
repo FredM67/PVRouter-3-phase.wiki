@@ -13,13 +13,14 @@ Dans certains cas, il est nécessaire d'être raccordé en triphasé, voici quel
 - utilisation de machines puissantes (raboteuse, ...)
 - abonnement au-delà de 18kVA
 
-Lorsque l'on installe un système de production électrique (panneaux photovoltaiques, éolienne ...), selon la puissance, il peut être nécessaire également d'être raccordé en triphasé.
+Lorsque l'on installe un système de production électrique (panneaux photovoltaïques, éolienne ...), selon la puissance, il peut être nécessaire également d'être raccordé en triphasé.
 Ainsi, les installations inférieures à 6kWc peuvent être raccordées indifféremment en mono ou tri, mais les installations au-delà doivent être en triphasé, car la puissance d'injection maximale est de 6kVA.
 
 Tout l'art de l'autoconsommation est de consommer sa propre production électrique, et rien que sa production électrique, ni plus, ni moins.
 
 ## Comment calculer le surplus en triphasé?
 > ATTENTION : ceci est valable pour la France et de nombreux autres pays mais pas partout. Dans certains pays, le surplus est évalué PAR PHASE.
+
 Un compteur triphasé se comporte comme 3 sous-compteurs monophasés.
 Chaque sous-compteur calcule la puissance algébrique (positive pour consommation, négative pour injection) sur chaque phase, puis on fait la somme totale.
 Exemple:
@@ -33,11 +34,11 @@ L'exemple l'illustre parfaitement. Sur la phase L2, si j'avais une installation 
 alors on aurait potentiellement une injection de 7kW... interdit ! D'où la nécessité dans ce cas d'un raccordement triphasé ET du branchement du système de production sur au moins 2 phases.
 
 En restant focaliser sur le fonctionnement d'un compteur triphasé, on en conclut donc que le type de raccordement au réseau est une caractéristique principale qui va déterminer ce que l'on peut installer/utiliser derrière en matière de consommateurs ainsi que producteurs.
-Pour faire une image, si je fais des fondations pour une maison, je ne pourrai pas construire un immeuble dessus, par contre si je fais des fondations pour un immeuble, je pourrai contruire un immeuble ou une maison dessus.
+Pour faire une image, si je fais des fondations pour une maison, je ne pourrai pas construire un immeuble dessus, par contre si je fais des fondations pour un immeuble, je pourrai construire un immeuble ou une maison dessus.
 Un raccordement monophasé n'autorise QUE du monophasé (avec les limitations légales/techniques qui vont avec), un raccordement triphasé permettra "tout" (consommateurs/producteurs mono, bi ou triphasés).
 Comme on dit, qui peut le plus, peut le moins !
 
-Quid des onduleurs, micro-onduleurs ?
+## Quid des onduleurs, micro-onduleurs ?
 Techniquement, un onduleur permet de transformer du courant continu (ce qui sort de chaque panneau par exemple) en courant alternatif.
 Pour une installation PV, on peut installer 2 types d'onduleur :
 - onduleur central : tous les panneaux sont branchés dessus, il convertit le courant produit en courant alternatif mono ou triphasé
@@ -47,7 +48,7 @@ Note : sur le marché, certains fabricants proposent des systèmes à mi-chemin 
 
 Lorsque l'on a choisi des micro-onduleurs, on obtient alors une installation bi ou triphasé en répartissant les micro-onduleurs sur les phases.
 Cette répartition peut se faire "à la main" ou en utilisant un cable triphasé comme celui d'Enphase. Sur ce cable triphasé, les connecteurs sont alternativement branchés sur chacune des phases.
-Ainsi, si j'ai un cable tri Enphase, les connecteurs C1, C4, C7, ... seront sur une phase, les connecteurs C2, C5, C8, ... seront sur une autre phase, et les connecteurs C3, C6, C9, .. seront sur la 3ième phase.
+Ainsi, si j'ai un cable tri Enphase, les connecteurs C1, C4, C7, ... seront sur une phase, les connecteurs C2, C5, C8, ... seront sur une autre phase, et les connecteurs C3, C6, C9, .. seront sur la 3ème phase.
 Bien sûr, selon la configuration des champs PV, on peut aussi utiliser 3 cables monophasés, qu'il faudra alors raccorder dans une boite de dérivation chacun sur une phase différente.
 
 ## Et le routeur dans tout ça ?
@@ -64,7 +65,7 @@ La carte-mère elle-même se décompose en 3 parties :
 * la partie sorties, ou plutôt contrôle des sorties, qui va piloter la ou les sorties.
 
 La partie mesure se comporte exactement comme un compteur électrique. A l'aide de 3 pinces ampèremétriques, on va mesurer sur chaque phase ce qui rentre (consommation) et ce qui sort (injection).
-Le micro-controleur va compiler ces valeurs mesurées et en fonction de la situation globale (consommation ou injection), il va activer ou désactiver une ou plusieurs sorties.
+Le microcontrôleur va compiler ces valeurs mesurées et en fonction de la situation globale (consommation ou injection), il va activer ou désactiver une ou plusieurs sorties.
 Pour avoir un ordre d'idée, le routeur triphasé de Robin Emley, après optimisation du programme, effectue 9600 mesures par seconde (soit 3200 mesures par phase par seconde).
 
 La puissance moyenne de l'appareil branché sur une sortie du routeur va varier en temps réel en fonction du surplus. Sans rentrer dans les détails (https://learn.openenergymonitor.org/pv-diversion/mk2/switchdev),
@@ -72,7 +73,7 @@ on va hacher le courant qui va alimenter la résistance.
 C'est la raison pour laquelle SEULS les appareils purement résistifs, c'est-à-dire sans aucune électronique, peuvent être branchés sur un routeur.
 Un circuit électronique ne supporterait pas longtemps du courant haché !
 
-De la même facon, un relais ne supporterait pas ce traitement, on utilise donc des triacs ou SSR pour hacher le courant.
+De la même façon, un relais ne supporterait pas ce traitement, on utilise donc des triacs ou SSR pour hacher le courant.
 Ces composants fonctionnent comme des interrupteurs qui pourraient changer d'état jusqu'à 50 fois par seconde !
 
 A RETENIR : le choix du routeur, monophasé ou triphasé, se fait UNIQUEMENT en fonction du raccordement au réseau électrique.
@@ -82,8 +83,8 @@ Un appareil purement résistif triphasé n'est rien d'autre que 3 appareils pure
 En observant les chauffe-eaux indiqués "compatibles" triphasé, on constatera que leur résistance est constituée de 3 éléments chauffants (ou un multiple de 3).
 Si je prends comme exemple mes 2 chauffe-eaux :
 
-    sur celui de 6600W, j'ai 3 résistances stéatiques individuelles, chacune avec 2 éléments chauffants,
-    sur l'autre de 1800W, j'ai une résistance stéatique avec 3 éléments chauffants.
+    sur celui de 6600W, j'ai 3 résistances stéatites individuelles, chacune avec 2 éléments chauffants,
+    sur l'autre de 1800W, j'ai une résistance stéatite avec 3 éléments chauffants.
 
 Pour alimenter un tel appareil, on utilisera alors 2 ou 3 sorties sur le routeur, selon que l'on a, au niveau de l'appareil lui-même, du triphasé avec neutre ou sans neutre.
 Pour plus de détails, et notamment comment passer un chauffe-eau compatible de monophasé à triphasé, sans rien débourser (tout au plus quelques euros), c'est ici (https://github.com/FredM67/PVRouter-3-phase/tree/main/lang/fr-fr#applications--diagrammes-de-c%C3%A2blage)
