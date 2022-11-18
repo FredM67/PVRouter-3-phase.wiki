@@ -1,5 +1,5 @@
 # L'autoconsommation en triphasé pour les nuls
-Ou comment s'y retrouver entre raccordement triphasé au réseau de distribution, installation PV mono/bi/triphasée, consommateurs mono/triphasé, choix du routeur
+_Ou comment s'y retrouver entre raccordement triphasé au réseau de distribution, installation PV mono/bi/triphasée, consommateurs mono/triphasé, choix du routeur_
 
 Votre habitation est raccordée en triphasé au réseau de distribution et vous souhaitez optimiser votre autoconsommation.
 Voici tous ce que vous devez savoir pour avoir les idées claires.
@@ -9,9 +9,9 @@ La plupart des installations électriques en France sont en configuration "monop
 Le courant est acheminé par un seul conducteur, la phase, le neutre servant pour le retour.
 
 Dans certains cas, il est nécessaire d'être raccordé en triphasé, voici quelques exemples :
-- pompe à chaleur eau-eau qui existe uniquement en triphasé
-- utilisation de machines puissantes (raboteuse, ...)
-- abonnement au-delà de 18kVA
+* pompe à chaleur eau-eau qui existe uniquement en triphasé
+* utilisation de machines puissantes (raboteuse, ...)
+* abonnement au-delà de 18kVA
 
 Lorsque l'on installe un système de production électrique (panneaux photovoltaïques, éolienne ...), selon la puissance, il peut être nécessaire également d'être raccordé en triphasé.
 Ainsi, les installations inférieures à 6kWc peuvent être raccordées indifféremment en mono ou tri, mais les installations au-delà doivent être en triphasé, car la puissance d'injection maximale est de 6kVA.
