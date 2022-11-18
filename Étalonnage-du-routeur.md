@@ -17,5 +17,5 @@ Le débit du flux d'impulsions pour le matériel testé peut être ajusté en mo
 
 Pour simplifier la procédure, il faudra veiller, si possible, à avoir une consommation constante pendant la phase d'étalonnage (brancher par exemple un sèche-cheveux, et débrancher tout le reste).
 
-En triphasé, il faudra répéter l'opération sur chacune des phases.
+En triphasé, il faudra répéter l'opération sur chacune des phases.  
 Une ligne de mesure comprend TOUS les composants en partant de la pince jusqu'au convertisseur analogique du microcontrôleur. Chaque pince devra alors être marquée pour savoir à quelle ligne elle correspond.
