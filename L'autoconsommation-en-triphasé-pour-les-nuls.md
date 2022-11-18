@@ -1,10 +1,9 @@
-# L'autoconsommation en triphasé pour les nuls
 _Ou comment s'y retrouver entre raccordement triphasé au réseau de distribution, installation PV mono/bi/triphasée, consommateurs mono/triphasé, choix du routeur_
 
 Votre habitation est raccordée en triphasé au réseau de distribution et vous souhaitez optimiser votre autoconsommation.
 Voici tous ce que vous devez savoir pour avoir les idées claires.
 
-## Le triphasé, c'est quoi?
+# Le triphasé, c'est quoi?
 La plupart des installations électriques en France sont en configuration "monophasée".
 Le courant est acheminé par un seul conducteur, la phase, le neutre servant pour le retour.
 
@@ -18,7 +17,7 @@ Ainsi, les installations inférieures à 6kWc peuvent être raccordées indiffé
 
 Tout l'art de l'autoconsommation est de consommer sa propre production électrique, et rien que sa production électrique, ni plus, ni moins.
 
-## Comment calculer le surplus en triphasé?
+# Comment calculer le surplus en triphasé?
 > **ATTENTION** : ceci est valable pour la France et de nombreux autres pays mais pas partout. Dans certains pays, le surplus est évalué PAR PHASE.
 
 Un compteur triphasé se comporte comme 3 sous-compteurs monophasés.
@@ -41,7 +40,7 @@ Un raccordement monophasé n'autorise QUE du monophasé (avec les limitations l�
 
 Comme on dit, qui peut le plus, peut le moins !
 
-## Quid des onduleurs, micro-onduleurs ?
+# Quid des onduleurs, micro-onduleurs ?
 Techniquement, un onduleur permet de transformer du courant continu (ce qui sort de chaque panneau par exemple) en courant alternatif.
 Pour une installation PV, on peut installer 2 types d'onduleur :
 * **onduleur central** : tous les panneaux sont branchés dessus, il convertit le courant produit en courant alternatif mono ou triphasé
@@ -54,7 +53,7 @@ Cette répartition peut se faire "à la main" ou en utilisant un cable triphasé
 Ainsi, si j'ai un cable tri Enphase, les connecteurs C1, C4, C7, ... seront sur une phase, les connecteurs C2, C5, C8, ... seront sur une autre phase, et les connecteurs C3, C6, C9, .. seront sur la 3ème phase.
 Bien sûr, selon la configuration des champs PV, on peut aussi utiliser 3 cables monophasés, qu'il faudra alors raccorder dans une boite de dérivation chacun sur une phase différente.
 
-## Et le routeur dans tout ça ?
+# Et le routeur dans tout ça ?
 L'objectif du routeur est de surveiller le point de connexion au réseau d'un local équipé d'un ou plusieurs systèmes de production électrique et de détourner tout excédent d'énergie à des fins appropriées sur site.
 En l'absence d'un tel système, l'énergie excédentaire s'écoule vers le réseau et ne profite pas au propriétaire.
 
@@ -80,7 +79,7 @@ Ces composants fonctionnent comme des interrupteurs qui pourraient changer d'ét
 
 > **A RETENIR** : le choix du routeur, monophasé ou triphasé, se fait UNIQUEMENT en fonction du raccordement au réseau électrique.
 
-## J'ai un chauffe-eau triphasé, je fais comment ?
+# J'ai un chauffe-eau triphasé, je fais comment ?
 Un appareil purement résistif triphasé n'est rien d'autre que 3 appareils purement résistifs "agglomérés", chacun ayant une puissance d'un tiers du total.
 En observant les chauffe-eaux indiqués "compatibles" triphasé, on constatera que leur résistance est constituée de 3 éléments chauffants (ou un multiple de 3).
 Si je prends comme exemple mes 2 chauffe-eaux :
@@ -90,6 +89,6 @@ Si je prends comme exemple mes 2 chauffe-eaux :
 Pour alimenter un tel appareil, on utilisera alors 2 ou 3 sorties sur le routeur, selon que l'on a, au niveau de l'appareil lui-même, du triphasé avec neutre ou sans neutre.
 Pour plus de détails, et notamment comment passer un chauffe-eau compatible de monophasé à triphasé, sans rien débourser (tout au plus quelques euros), c'est [ici](https://github.com/FredM67/PVRouter-3-phase/tree/main/lang/fr-fr#applications--diagrammes-de-c%C3%A2blage).
 
-### Thermostat non mécanique type ACI
+## Thermostat non mécanique type ACI
 Pour ceux qui ont des chauffe-eaux avec carte ACI, il y a aussi des explications. J'entends tout et n'importe quoi à ce sujet, surtout n'importe quoi, tout ce que j'explique est avéré ET vérifié. L'erreur étant humaine, si jamais il y a des erreurs ou des choses peu/pas claires, merci de le signaler via l'onglet "Issues" sur github.  
 Par ailleurs, je déconseille **TRÈS FORTEMENT** à quiconque de modifier directement la carte ACI comme certains inconscients (limite incompétents) le préconisent.
