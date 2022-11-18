@@ -19,7 +19,7 @@ Ainsi, les installations inférieures à 6kWc peuvent être raccordées indiffé
 Tout l'art de l'autoconsommation est de consommer sa propre production électrique, et rien que sa production électrique, ni plus, ni moins.
 
 ## Comment calculer le surplus en triphasé?
-> ATTENTION : ceci est valable pour la France et de nombreux autres pays mais pas partout. Dans certains pays, le surplus est évalué PAR PHASE.
+> **ATTENTION** : ceci est valable pour la France et de nombreux autres pays mais pas partout. Dans certains pays, le surplus est évalué PAR PHASE.
 
 Un compteur triphasé se comporte comme 3 sous-compteurs monophasés.
 Chaque sous-compteur calcule la puissance algébrique (positive pour consommation, négative pour injection) sur chaque phase, puis on fait la somme totale.
@@ -47,7 +47,7 @@ Pour une installation PV, on peut installer 2 types d'onduleur :
 * **onduleur central** : tous les panneaux sont branchés dessus, il convertit le courant produit en courant alternatif mono ou triphasé
 * **micro-onduleur** : chaque panneau dispose de son propre micro-onduleur, qui convertit le courant produit en monophasé.
 
-> Note : sur le marché, certains fabricants proposent des systèmes à mi-chemin entre onduleur central et "vrai" micro-onduleur. Sur ces "mini-onduleurs", on peut brancher entre 2 et 4 panneaux, et certains produisent du courant triphasé.
+> **Note** : sur le marché, certains fabricants proposent des systèmes à mi-chemin entre onduleur central et "vrai" micro-onduleur. Sur ces "mini-onduleurs", on peut brancher entre 2 et 4 panneaux, et certains produisent du courant triphasé.
 
 Lorsque l'on a choisi des micro-onduleurs, on obtient alors une installation bi ou triphasé en répartissant les micro-onduleurs sur les phases.
 Cette répartition peut se faire "à la main" ou en utilisant un cable triphasé comme celui d'Enphase. Sur ce cable triphasé, les connecteurs sont alternativement branchés sur chacune des phases.
@@ -78,7 +78,7 @@ Un circuit électronique ne supporterait pas longtemps du courant haché !
 De la même façon, un relais ne supporterait pas ce traitement, on utilise donc des triacs ou SSR pour hacher le courant.
 Ces composants fonctionnent comme des interrupteurs qui pourraient changer d'état jusqu'à 50 fois par seconde !
 
-> A RETENIR : le choix du routeur, monophasé ou triphasé, se fait UNIQUEMENT en fonction du raccordement au réseau électrique.
+> **A RETENIR** : le choix du routeur, monophasé ou triphasé, se fait UNIQUEMENT en fonction du raccordement au réseau électrique.
 
 ## J'ai un chauffe-eau triphasé, je fais comment ?
 Un appareil purement résistif triphasé n'est rien d'autre que 3 appareils purement résistifs "agglomérés", chacun ayant une puissance d'un tiers du total.
