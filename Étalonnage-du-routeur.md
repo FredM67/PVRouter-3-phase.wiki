@@ -13,7 +13,7 @@ Cette méthode ne nécessite aucun appareil de mesure, mais n'est pas la rapide 
 
 La plupart des compteurs génèrent un flux d'impulsions optiques pour montrer le taux auquel l'énergie est consommée. En installant une pince ampèremétrique (CT, pour Current Transformer) autour de l'un des câbles d'alimentation entrants et en exécutant le logiciel approprié sur le matériel testé, un flux similaire d'impulsions optiques peut être généré.
 
-Le débit du flux d'impulsions pour le matériel testé peut être ajusté en modifiant la valeur `powerCal` correspondante. Lorsque les deux flux d'impulsions sont synchronisés, un étalonnage correct a été réalisé.
+Le débit du flux d'impulsions pour le matériel testé peut être ajusté en modifiant la valeur `f_powerCal` correspondante. Lorsque les deux flux d'impulsions sont synchronisés, un étalonnage correct a été réalisé.
 
 Pour simplifier la procédure, il faudra veiller, si possible, à avoir une consommation constante pendant la phase d'étalonnage (brancher par exemple un sèche-cheveux, et débrancher tout le reste).
 
