@@ -1,0 +1,4 @@
+Étant donné qu'en triphasé, le routeur calcule la somme algébrique des puissances instantannées sur chaque phase, il faut que les mesures soient aussi précises que possible.
+
+Les composants électroniques ne sont jamais parfaits. Ils ont chacun des caractéristiques données accompagnées d'une tolérance. Les tolérances classiques sont de 5 ou 10%.
+Il convient donc d'étalonnage chaque ligne de mesure afin que la somme finale soit la plus juste possible.
