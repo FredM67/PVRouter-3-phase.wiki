@@ -21,3 +21,8 @@ Le schéma se trouve [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main
 
 Lorsque la platine de puissance est installée sur un chauffe-eau, elle se présente comme ceci:
 ![Platine de puissance triphasée in situ](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/c3620bbc-4015-474a-bf46-3d4c9a51c02c.jpg)
+
+Détail de la zone connecteur P3:
+![Détail de la sortie de la carte de puissance](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/45df385b-920a-4481-9a2a-8a5a469650a1.jpg)
+
+Le connecteur P3, sur le schéma, est entouré en vert sur la photo détaillée précédente.
