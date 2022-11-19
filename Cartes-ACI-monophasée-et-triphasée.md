@@ -14,7 +14,7 @@ Les sorties du routeur devront être intercalées entre la sortie de la platine 
 
 Le schéma se trouve [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/sch%C3%A9ma%20ACI%20mono.jpg).
 
-## Modification à effectuer pour brancher les sorties du routeur
+## Modification à effectuer pour brancher la sortie du routeur
 > **ALERTE SECURITÉ : Avant toutes manipulations sur l’appareil, il est impératif de couper l'alimentation de votre chauffe‑eau électrique au tableau électrique et de vérifier à l'aide d'un testeur de tension l'abscence effective de tension aux bornes de la platine de puissance.  
 Dans le doute, couper le disjoncteur principal.**
 
