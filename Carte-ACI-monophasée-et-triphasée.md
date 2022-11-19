@@ -25,4 +25,6 @@ Lorsque la platine de puissance est installée sur un chauffe-eau, elle se prés
 Détail de la zone connecteur P3:  
 ![Détail de la sortie de la carte de puissance](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/45df385b-920a-4481-9a2a-8a5a469650a1.jpg)
 
-Le connecteur P3, sur le schéma, est entouré en vert sur la photo détaillée précédente.
+Le connecteur P3, sur le schéma, est entouré en **vert** sur la photo détaillée précédente.  
+Pour câbler les 2 sorties du routeur triphasé, il conviendra de couper les 2 fils rouges aux endroits entourés en **jaune**.
+> **ATTENTION** : la platine de puissance triphasé ne coupe que 2 phases, via les relais K2 et K4. En fonctionnement normal (température inférieure à la température de sécurité), les **relais K1 et K3 sont toujours fermés** (passants).
