@@ -23,7 +23,7 @@ Lorsque la platine de puissance est installée sur un chauffe-eau, elle se prés
 ![Platine de puissance triphasée in situ](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/c3620bbc-4015-474a-bf46-3d4c9a51c02c.jpg)
 
 ## Modification à effectuer pour brancher les sorties du routeur
-> **ATTENTION : Avant toutes manipulations sur l’appareil, il est impératif de couper l'alimentation de votre chauffe‑eau électrique au tableau électrique et de vérifier à l'aide d'un testeur de tension l'abscence effective de tension aux bornes de la platine de puissance. Dans le doute, couper le disjoncteur principal.**
+> **ATTENTION : Avant toutes manipulations sur l’appareil, il est impératif de couper l'alimentation de votre chauffe‑eau électrique au tableau électrique et de vérifier à l'aide d'un testeur de tension l'abscence effective de tension aux bornes de la platine de puissance. _Dans le doute, couper le disjoncteur principal_.**
 
 Détail de la zone connecteur P3:  
 ![Détail de la sortie de la carte de puissance](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/45df385b-920a-4481-9a2a-8a5a469650a1.jpg)
