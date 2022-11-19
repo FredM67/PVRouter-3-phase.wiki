@@ -11,9 +11,11 @@ Les sorties du routeur devront être intercalées entre la sortie de la platine 
 
 # Version monophasée
 ![Platine de puissance monophasée](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/carte-puissance-mono-verte-chauffe-eau-aci.jpg)
+Le schéma se trouve [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/sch%C3%A9ma%20ACI%20mono.jpg).
 
 # Version triphasée
 ![Platine de puissance triphasée](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/carte-puissance-triphase-chauffe-eau-aci.jpg)
+Le schéma se trouve [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/sch%C3%A9ma%20ACI%20tri.jpg).
 
 Lorsque la platine de puissance est installée sur un chauffe-eau, elle se présente comme ceci:
 ![Platine de puissance triphasée in situ](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/c3620bbc-4015-474a-bf46-3d4c9a51c02c.jpg)
