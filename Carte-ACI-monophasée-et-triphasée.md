@@ -49,7 +49,9 @@ Le connecteur P3, sur le schéma, est entouré en **vert** sur la photo détaill
 Pour câbler les 2 sorties du routeur triphasé, il conviendra de couper les 2 fils rouges aux endroits entourés en **jaune**.
 > **ATTENTION** : la platine de puissance triphasé ne coupe que 2 phases, via les relais K2 et K4. En fonctionnement normal (température inférieure à la température de sécurité), les **relais K1 et K3 sont toujours fermés** (passants).
 
-Une fois que les 2 fils rouges, à droite, et à gauche, ont été coupés, on "insèrera" les sorties du routeur. Il conviendra de respecter les normes en vigueur :
+Une fois que les 2 fils rouges, à droite, et à gauche, ont été coupés, on "insèrera" les sorties du routeur.
+
+Il conviendra de respecter les normes en vigueur :
 * les rallonges de câble DOIVENT être de section minimale **$2.5mm^2$**
 * il est vivement conseillé d'utiliser des borniers type "Wago" et non des dominos "à l'ancienne" supportant **20A** minimum.
 * ne pas étamer les extrémités dénudées. Les borniers WAGO sont prévus pour les fils souples avec ou sans embout serti.
