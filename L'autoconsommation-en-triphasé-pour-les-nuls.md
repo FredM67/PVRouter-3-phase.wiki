@@ -49,9 +49,9 @@ Pour une installation PV, on peut installer 2 types d'onduleur :
 > **Note** : sur le marché, certains fabricants proposent des systèmes à mi-chemin entre onduleur central et "vrai" micro-onduleur. Sur ces "mini-onduleurs", on peut brancher entre 2 et 4 panneaux, et certains produisent du courant triphasé.
 
 Lorsque l'on a choisi des micro-onduleurs, on obtient alors une installation bi ou triphasé en répartissant les micro-onduleurs sur les phases.
-Cette répartition peut se faire "à la main" ou en utilisant un cable triphasé comme celui d'Enphase. Sur ce cable triphasé, les connecteurs sont alternativement branchés sur chacune des phases.
-Ainsi, si j'ai un cable tri Enphase, les connecteurs C1, C4, C7, ... seront sur une phase, les connecteurs C2, C5, C8, ... seront sur une autre phase, et les connecteurs C3, C6, C9, .. seront sur la 3ème phase.
-Bien sûr, selon la configuration des champs PV, on peut aussi utiliser 3 cables monophasés, qu'il faudra alors raccorder dans une boite de dérivation chacun sur une phase différente.
+Cette répartition peut se faire "à la main" ou en utilisant un câble triphasé comme celui d'Enphase. Sur ce câble triphasé, les connecteurs sont alternativement branchés sur chacune des phases.
+Ainsi, si j'ai un câble tri Enphase, les connecteurs C1, C4, C7, ... seront sur une phase, les connecteurs C2, C5, C8, ... seront sur une autre phase, et les connecteurs C3, C6, C9, .. seront sur la 3ème phase.
+Bien sûr, selon la configuration des champs PV, on peut aussi utiliser 3 câbles monophasés, qu'il faudra alors raccorder dans une boite de dérivation chacun sur une phase différente.
 
 # Et le routeur dans tout ça ?
 L'objectif du routeur est de surveiller le point de connexion au réseau d'un local équipé d'un ou plusieurs systèmes de production électrique et de détourner tout excédent d'énergie à des fins appropriées sur site.
