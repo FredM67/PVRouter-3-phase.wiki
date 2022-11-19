@@ -3,7 +3,8 @@ Ce système est composé de 2 platines électroniques:
 * la **platine de puissance** qui existe en version monophasée ou triphasée.
 * la **platine principale** qui est commune, que l'on soit en monophasé ou en triphasé. Elle est située en dessous de la platine de puissance, est alimentée par cette dernière et contrôle en retour l'alimentation des résistances en fonction de la température choisie. C'est aussi cette platine qui gère la protection de la cuve du chauffe-eau.
 
-Lorsque l'on veut installer un routeur, il sera nécessaire que la platine de puissance soit alimentée par du **courant permanent**, ce qui exclue donc que la platine de puissance soit branchée en aval du ou des sorties du routeur.  
+Lorsque l'on veut installer un routeur, il sera nécessaire que la platine de puissance soit alimentée par du **courant permanent**, ce qui exclue donc que la platine de puissance soit branchée en aval du ou des sorties du routeur.
+
 Les sorties du routeur devront être intercalées entre la sortie de la platine de puissance (connecteur blanc d'où sortent 5 fils, dans l'ordre un rouge, une bleu, un rouge, un bleu et un rouge) et les résistances du chauffe-eau.
 
 # Version monophasée
