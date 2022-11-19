@@ -14,6 +14,20 @@ Les sorties du routeur devront être intercalées entre la sortie de la platine 
 
 Le schéma se trouve [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/sch%C3%A9ma%20ACI%20mono.jpg).
 
+## Modification à effectuer pour brancher les sorties du routeur
+> **ALERTE SECURITÉ : Avant toutes manipulations sur l’appareil, il est impératif de couper l'alimentation de votre chauffe‑eau électrique au tableau électrique et de vérifier à l'aide d'un testeur de tension l'abscence effective de tension aux bornes de la platine de puissance.  
+Dans le doute, couper le disjoncteur principal.**
+
+Pour câbler la sortie du routeur triphasé, il conviendra de couper les 3 fils rouges aux endroits entourés en **jaune**.
+
+Une fois que les 3 fils rouges ont été coupés, on "insèrera" la sortie du routeur.  
+Pour cela, nous aurons besoin de 2 borniers type Wago avec au moins 4 pôles chacun. Dans le premier, en sortie de platine de puissance, nous y insérerons les 3 fils rouges provenant du connecteur blanc, ainsi qu'un nouveau fil (n'importe quelle couleur, ni bleu ni vert/jaune) qui sera branché à une borne du TRIAC.  
+Dans le 2ème bornier, nous y insérerons les 3 fils rouges allant à la résistance, ainsi qu'un autre fil (n'importe quelle couleur, ni bleu ni vert/jaune) provenant de la 2ème borne du TRIAC.
+
+Il conviendra de respecter les normes en vigueur :
+* les rallonges de câble DOIVENT être de section minimale **$2.5mm^2$**
+* il est vivement conseillé d'utiliser des borniers type "Wago" et non des dominos "à l'ancienne" supportant **20A** minimum.
+
 # Version triphasée
 ![Platine de puissance triphasée](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/carte-puissance-triphase-chauffe-eau-aci.jpg)
 
