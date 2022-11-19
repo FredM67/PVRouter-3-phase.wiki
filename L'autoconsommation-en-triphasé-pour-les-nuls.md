@@ -90,7 +90,7 @@ Pour alimenter un tel appareil, on utilisera alors 2 ou 3 sorties sur le routeur
 Pour plus de détails, et notamment comment passer un chauffe-eau compatible de monophasé à triphasé, sans rien débourser (tout au plus quelques euros), c'est [ici](https://github.com/FredM67/PVRouter-3-phase/tree/main/lang/fr-fr#applications--diagrammes-de-c%C3%A2blage).
 
 ## Thermostat non mécanique type ACI
-Pour ceux qui ont des chauffe-eaux avec carte ACI, il y a aussi des [explications](Carte-ACI-monophasée-et-triphasée).
+Pour ceux qui ont des chauffe-eaux avec carte ACI, il y a aussi des [explications](Cartes-ACI-monophasée-et-triphasée).
 
 J'entends tout et n'importe quoi à ce sujet, surtout n'importe quoi, tout ce que j'explique est avéré ET vérifié. L'erreur étant humaine, si jamais il y a des erreurs ou des choses peu/pas claires, merci de le signaler via l'onglet "Issues" sur github.  
 
