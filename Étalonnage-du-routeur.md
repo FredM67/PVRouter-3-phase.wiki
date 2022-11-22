@@ -33,3 +33,9 @@ Si j'étalonne la phase L1, alors P1 devra afficher la même valeur que celle af
 En triphasé, il faudra répéter l'opération sur chacune des phases.  
 Une ligne de mesure comprend **TOUS** les composants en partant de la pince jusqu'au convertisseur analogique du microcontrôleur.  
 **Chaque pince devra alors être marquée pour savoir à quelle ligne elle correspond**.
+
+## Méthode avec un appareil de mesure annexe
+Cette méthode nécessite un appareil de mesure, type wattmètre ou un autre compteur.
+
+> **ALERTE SÉCURITÉ** : Potentiellement, selon l'appareil utilisé, il faudra modifier le câblage électrique. Avant toutes manipulations, il est impératif de couper l'alimentation au tableau électrique et de vérifier à l'aide d'un testeur de tension l’absence effective de tension.  
+Dans le doute, couper le disjoncteur principal.
