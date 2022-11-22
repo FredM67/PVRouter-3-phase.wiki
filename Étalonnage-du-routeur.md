@@ -30,6 +30,15 @@ L'affichage dans le Moniteur Série se présente de comme ceci :
 `P1`, `P2`, `P3` représentent les puissances moyennées sur 5 secondes sur chaque phase. `P` est la puissance totale moyenne totale sur 5 secondes.  
 Si j'étalonne la phase L1, alors P1 devra afficher la même valeur que celle affichée par le compteur pour cette même phase.
 
+### Comment trouver le bon `f_powerCal` du 1er coup
+Avant de télécharge le sketch d'étalonnage, je veille à définir les valeurs comme ceci :
+```cpp
+constexpr float f_powerCal[NO_OF_PHASES]{0.05000f, 0.05000f, 0.05000f};
+```
+Supposons que le compteur affiche **2250**, et que le log du routeur affiche **2000**.  
+On aura alors :
+$$f_{powerCal} = 0.05000 * 2250 / 2000 = 0.05625$$
+
 En triphasé, il faudra répéter l'opération sur chacune des phases.  
 Une ligne de mesure comprend **TOUS** les composants en partant de la pince jusqu'au convertisseur analogique du microcontrôleur.  
 **Chaque pince devra alors être marquée pour savoir à quelle ligne elle correspond**.
