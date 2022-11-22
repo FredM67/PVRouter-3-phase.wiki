@@ -31,4 +31,5 @@ L'affichage dans le Moniteur Série se présente de comme ceci :
 Si j'étalonne la phase L1, alors P1 devra afficher la même valeur que celle affichée par le compteur pour cette même phase.
 
 En triphasé, il faudra répéter l'opération sur chacune des phases.  
-Une ligne de mesure comprend TOUS les composants en partant de la pince jusqu'au convertisseur analogique du microcontrôleur. Chaque pince devra alors être marquée pour savoir à quelle ligne elle correspond.
+Une ligne de mesure comprend **TOUS** les composants en partant de la pince jusqu'au convertisseur analogique du microcontrôleur.  
+**Chaque pince devra alors être marquée pour savoir à quelle ligne elle correspond**.
