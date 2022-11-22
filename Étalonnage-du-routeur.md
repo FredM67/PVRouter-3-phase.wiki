@@ -16,7 +16,9 @@ La plupart des compteurs génèrent un flux d'impulsions optiques pour montrer l
 
 Le débit du flux d'impulsions pour le matériel testé peut être ajusté en modifiant la valeur `f_powerCal` correspondante. Lorsque les deux flux d'impulsions sont synchronisés, un étalonnage correct a été réalisé.
 
-Pour **simplifier la procédure**, il faudra veiller, si possible, à avoir une **consommation constante pendant la phase d'étalonnage** (brancher par exemple un radiateur électrique, et débrancher tout le reste).
+Pour **simplifier la procédure**, il faudra veiller, si possible, à avoir une **consommation constante pendant la phase d'étalonnage** (brancher par exemple un radiateur électrique, une bouilloire, et débrancher tout le reste). L'utilisation d'un appareil **purement résistif**, donc sans ventilateur ni autre chose qu'une résistance, simplifiera l'étalonnage.
+
+Il est possible également de relever la consommation affichée par le compteur sur la phase en cours d'étalonnage. Il faudra alors faire correspondre la puissance affichée par le routeur dans le _Moniteur Série de l'Arduino IDE_ avec celle affichée par le compteur. D'où l'intérêt de ne pas avoir d'appareils qui vont se mettre en routeur sporadiquement (réfrigérateur, ...).
 
 En triphasé, il faudra répéter l'opération sur chacune des phases.  
 Une ligne de mesure comprend TOUS les composants en partant de la pince jusqu'au convertisseur analogique du microcontrôleur. Chaque pince devra alors être marquée pour savoir à quelle ligne elle correspond.
