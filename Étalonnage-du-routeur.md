@@ -3,7 +3,7 @@
 Les composants électroniques ne sont jamais parfaits. Ils ont chacun des caractéristiques données accompagnées d'une tolérance. Les tolérances classiques sont de 5 ou 10%.
 Il convient donc d'étalonner chaque ligne de mesure afin que la somme finale soit la plus juste possible.
 
-> Pré-requis : les pinces doivent être installées sur chaque phase correspondante par rapport à l'alimentation du routeur.
+> **Pré-requis** : les pinces doivent être installées sur chaque phase correspondante par rapport à l'alimentation du routeur.
 Pour plus de détails, merci de consulter cette [page](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/HowToInstall.pdf).
 
 # Principe de base
