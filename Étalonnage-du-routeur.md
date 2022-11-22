@@ -16,7 +16,7 @@ La plupart des compteurs génèrent un flux d'impulsions optiques pour montrer l
 
 Le débit du flux d'impulsions pour le matériel testé peut être ajusté en modifiant la valeur `f_powerCal` correspondante. Lorsque les deux flux d'impulsions sont synchronisés, un étalonnage correct a été réalisé.
 
-Pour simplifier la procédure, il faudra veiller, si possible, à avoir une consommation constante pendant la phase d'étalonnage (brancher par exemple un radiateur électrique, et débrancher tout le reste).
+Pour **simplifier la procédure**, il faudra veiller, si possible, à avoir une **consommation constante pendant la phase d'étalonnage** (brancher par exemple un radiateur électrique, et débrancher tout le reste).
 
 En triphasé, il faudra répéter l'opération sur chacune des phases.  
 Une ligne de mesure comprend TOUS les composants en partant de la pince jusqu'au convertisseur analogique du microcontrôleur. Chaque pince devra alors être marquée pour savoir à quelle ligne elle correspond.
