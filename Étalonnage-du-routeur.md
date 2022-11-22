@@ -14,10 +14,14 @@ Pour **simplifier la procédure**, peu importe la méthode utilisée, il faudra 
 ## Méthode avec le compteur de distribution
 Cette méthode ne nécessite aucun appareil de mesure, mais n'est pas la rapide à réaliser.
 
+### À l'aide des flash du compteur (1 flash = 1Wh consommé)
 La plupart des compteurs génèrent un flux d'impulsions optiques pour montrer le taux auquel l'énergie est consommée. En installant une pince ampèremétrique (CT, pour Current Transformer) autour de l'un des câbles d'alimentation entrants et en exécutant le logiciel approprié sur le matériel testé, un flux similaire d'impulsions optiques peut être généré.
 
 Le débit du flux d'impulsions pour le matériel testé peut être ajusté en modifiant la valeur `f_powerCal` correspondante. Lorsque les deux flux d'impulsions sont synchronisés, un étalonnage correct a été réalisé.
 
+Il faudra aller par tatonnement. Si le flash du routeur est plus rapide que celui du compteur, il faut diminuer `f_powerCal` sinon l'augmenter.
+
+### À l'aide de l'affichage du compteur (plus simple et plus rapide)
 Il est possible également de relever la consommation affichée par le compteur sur la phase en cours d'étalonnage. Il faudra alors faire correspondre la puissance affichée par le routeur dans le _Moniteur Série de l'Arduino IDE_ avec celle affichée par le compteur. D'où l'intérêt de ne pas avoir d'appareils qui vont se mettre en routeur sporadiquement (réfrigérateur, ...).
 
 L'affichage dans le Moniteur Série se présente de comme ceci :  
@@ -30,7 +34,7 @@ L'affichage dans le Moniteur Série se présente de comme ceci :
 `P1`, `P2`, `P3` représentent les puissances moyennées sur 5 secondes sur chaque phase. `P` est la puissance totale moyenne totale sur 5 secondes.  
 Si j'étalonne la phase L1, alors P1 devra afficher la même valeur que celle affichée par le compteur pour cette même phase.
 
-### Comment trouver le bon `f_powerCal` du 1er coup
+#### Comment trouver le bon `f_powerCal` du 1er coup
 Avant de télécharge le sketch d'étalonnage, je veille à définir les valeurs comme ceci :
 ```cpp
 constexpr float f_powerCal[NO_OF_PHASES]{0.05000f, 0.05000f, 0.05000f};
