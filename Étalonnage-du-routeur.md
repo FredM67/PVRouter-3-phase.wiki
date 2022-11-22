@@ -39,3 +39,14 @@ Cette méthode nécessite un appareil de mesure, type wattmètre ou un autre com
 
 > **ALERTE SÉCURITÉ** : Potentiellement, selon l'appareil utilisé, il faudra modifier le câblage électrique. Avant toutes manipulations, il est impératif de couper l'alimentation au tableau électrique et de vérifier à l'aide d'un testeur de tension l’absence effective de tension.  
 Dans le doute, couper le disjoncteur principal.
+
+Pour cette méthode, le simple simple sera d'utiliser le chauffe-eau lui-même comme appareil d'étalonnage. Sur le même principe que la 1ère méthode, on va brancher l'appareil de mesure sur la ligne du chauffe-eau ainsi que l'une des pinces du routeur.
+> **ATTENTION** : la phase doit correspondre. Si j'étalonne la phase L1, le chauffe-eau DOIT être branché sur L1 et la pince du routeur DOIT être celle qui correspond à la phase L1.
+
+Selon que l'appareil affiche une puissance instantanée ou produit des flashs tous les Wh consommés, on appliquera la 1ère méthode.
+
+> Chauffe-eau triphasé : dans cette situation, on déplacera l'appareil de mesure sur chacune des phases, et on prendra la pince du routeur associée à la bonne phase. Il ne sera pas nécessaire de décâbler le chauffe-eau.
+
+Comme précédemment, il faudra répéter l'opération sur chacune des phases (décâbler le chauffe-eau sur une autre phase, ...).  
+Une ligne de mesure comprend **TOUS** les composants en partant de la pince jusqu'au convertisseur analogique du microcontrôleur.  
+**Chaque pince devra alors être marquée pour savoir à quelle ligne elle correspond**.
