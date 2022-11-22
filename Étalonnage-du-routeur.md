@@ -45,7 +45,7 @@ Pour cette méthode, le simple simple sera d'utiliser le chauffe-eau lui-même c
 
 Selon que l'appareil affiche une puissance instantanée ou produit des flashs tous les Wh consommés, on appliquera la 1ère méthode.
 
-> Chauffe-eau triphasé : dans cette situation, on déplacera l'appareil de mesure sur chacune des phases, et on prendra la pince du routeur associée à la bonne phase. Il ne sera pas nécessaire de décâbler le chauffe-eau.
+> **Chauffe-eau triphasé** : dans cette situation, on déplacera l'appareil de mesure sur chacune des phases, et on prendra la pince du routeur associée à la bonne phase. Il ne sera pas nécessaire de décâbler le chauffe-eau.
 
 Comme précédemment, il faudra répéter l'opération sur chacune des phases (décâbler le chauffe-eau sur une autre phase, ...).  
 Une ligne de mesure comprend **TOUS** les composants en partant de la pince jusqu'au convertisseur analogique du microcontrôleur.  
