@@ -1,5 +1,11 @@
 # Bienvenue sur la Wiki du routeur triphasé
 
+Le hardware de ce routeur triphasé n'est ni plus ni moins que celui inventé par Robin Emley.  
+Les modifications concernent uniquement la partie logicielle.
+
+Le programme a été optimisé, rendu plus lisible, et de nombreuses fonctionnalités ont été rajoutées.  
+L'Arduino n'étant pas un ordinateur, il est vivement recommandé d'activer uniquement les fonctionnalités dont on a besoin.
+
 ## Autoconsommation en triphasé
 Vous voulez savoir comment l'autoconsommation en triphasé fonctionne ? C'est par [ici](L'autoconsommation-en-triphas%C3%A9-pour-les-nuls).
 
