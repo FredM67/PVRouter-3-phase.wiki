@@ -4,6 +4,7 @@ Les composants électroniques ne sont jamais parfaits. Ils ont chacun des caract
 Il convient donc d'étalonner chaque ligne de mesure afin que la somme finale soit la plus juste possible.
 
 > Pré-requis : les pinces doivent être installées sur chaque phase correspondante par rapport à l'alimentation du routeur.
+Pour plus de détails, merci de consulter cette [page](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/HowToInstall.pdf).
 
 # Principe de base
 Cet étalonnage peut être réalisé selon plusieurs méthodes, selon que l'on possède ou non certains appareils de mesure (ampèremètre, wattmètre, voltmètre).
