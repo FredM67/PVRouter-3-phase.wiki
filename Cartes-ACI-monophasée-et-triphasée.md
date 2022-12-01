@@ -22,6 +22,8 @@ Dans le doute, couper le disjoncteur principal.**
 Détail de la zone connecteur P3:  
 ![Détail de la sortie de la carte de puissance](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/961b50d8-f7a0-4ff3-966e-446915d3f5a0.jpg)
 
+Il conviendra de vérifier que la carte de puissance est alimentée _dans le bon sens_, c'est à dire que **phase** et **neutre** correspondent.
+
 Pour câbler la sortie du routeur monophasé/triphasé, il conviendra de couper les 3 fils rouges aux endroits entourés en **jaune**.
 
 Une fois que les 3 fils rouges ont été coupés, on "insérera" la sortie du routeur.  
