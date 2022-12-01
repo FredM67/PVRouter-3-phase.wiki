@@ -7,7 +7,7 @@ Lorsque l'on veut installer un routeur, il sera nécessaire que la platine de pu
 
 Les sorties du routeur devront être intercalées entre la sortie de la platine de puissance (connecteur blanc d'où sortent 5 fils, dans l'ordre un rouge, une bleu, un rouge, un bleu et un rouge) et les résistances du chauffe-eau.
 
-> **Warning**:
+> **ATTENTION** :
 > je déconseille vivement à quiconque de modifier **physiquement** la platine de puissance. Cela peut être dangereux, c'est une **opération irréversible**, et dans tous les cas, il n'y aura plus **aucune garantie**.
 
 # Version monophasée
