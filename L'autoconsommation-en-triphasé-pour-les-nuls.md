@@ -67,7 +67,14 @@ La carte-mère elle-même se décompose en 3 parties :
 * la partie **mesures** qui va fournir au microcontrôleur la situation électrique à l'instant t,
 * la partie sorties, ou plutôt **contrôle des sorties**, qui va piloter la ou les sorties.
 
-La partie mesure se comporte exactement comme un compteur électrique. A l'aide de 3 pinces ampèremétriques, on va mesurer sur chaque phase ce qui rentre (consommation) et ce qui sort (injection).  
+***
+La **partie mesure** se **comporte exactement** comme un **compteur électrique**.
+C'est la raison pour laquelle le choix du routeur dépend du raccordement :
+* **raccordement monophasé** => **routeur monophasé**
+* **raccordement triphasé** => **routeur triphasé**.
+***
+
+A l'aide de 3 pinces ampèremétriques, on va mesurer sur chaque phase ce qui rentre (consommation) et ce qui sort (injection).  
 Le microcontrôleur va compiler ces valeurs mesurées et en fonction de la situation globale (consommation ou injection), il va activer ou désactiver une ou plusieurs sorties.  
 Pour avoir un ordre d'idée, le routeur triphasé de Robin Emley, après optimisation du programme, effectue 9600 mesures par seconde (soit 3200 mesures par phase par seconde).
 
