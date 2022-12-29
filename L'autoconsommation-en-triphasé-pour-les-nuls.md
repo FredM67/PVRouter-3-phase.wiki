@@ -1,4 +1,4 @@
-_Ou comment s'y retrouver entre raccordement triphasé au réseau de distribution, installation PV mono/bi/triphasée, consommateurs mono/triphasé, choix du routeur_
+_Ou comment s'y retrouver entre raccordement triphasé au réseau de distribution, installation PV mono/bi/triphasée, consommateur(s) mono(s)/triphasé(s), choix du routeur_
 
 Votre habitation est raccordée en triphasé au réseau de distribution et vous souhaitez optimiser votre autoconsommation.
 Voici tous ce que vous devez savoir pour avoir les idées claires.
