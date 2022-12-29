@@ -21,8 +21,9 @@ Tout l'art de l'autoconsommation est de consommer sa propre production électriq
 > **ATTENTION** : ceci est valable pour la France et de nombreux autres pays mais pas partout. Dans certains pays, le surplus est évalué PAR PHASE.
 
 Un compteur triphasé se comporte comme 3 sous-compteurs monophasés.
-Chaque sous-compteur calcule la puissance algébrique (positive pour consommation, négative pour injection) sur chaque phase, puis on fait la somme totale.  
-Exemple:
+Chaque sous-compteur calcule la puissance algébrique (positive pour consommation, négative pour injection) sur chaque phase, puis on fait la somme totale.
+
+Exemple :
 * phase L1 => consommation de 2000W      => +2000
 * phase L2 => injection de 3000W         => -3000
 * phase L3 => consommation de 500W       => + 500
