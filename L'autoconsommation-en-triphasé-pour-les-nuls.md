@@ -41,6 +41,25 @@ Un raccordement monophasé n'autorise QUE du monophasé (avec les limitations l�
 
 Comme on dit, qui peut le plus, peut le moins !
 
+### Je ne comprends toujours pas pourquoi, raccordement tri = routeur tri !!
+Prenons un exemple concret :
+* j'ai une production de 2kW sur une seule phase, L3 par exemple.
+* je consomme 500W sur L1.
+* je consomme 500W sur L2.
+* je consomme 300W sur L3.
+Nous avons donc un bilan au niveau compteur de : $$P_{totale} = \sum_{k=1}^3 P_k = 500 + 500 + (300 - 2000) = -700W$$
+
+Si j'utilise un routeur monophasé dont la pince est sur L3, il verra alors : $$P = 300 - 2000 = -1700W$$
+
+Mon chauffe-eau de 3000W est branché sur la phase L3, le routeur injecte donc 1700W dans le chauffe-eau.
+
+Au niveau du compteur, je me retrouve avec le bilan : $$P_{totale} = \sum_{k=1}^3 P_k = 500 + 500 + (300 + 1700 - 2000) = \textcolor{red}{\text{1000W}}$$
+Autrement dit, **je consomme 1000W** !!
+
+***
+Un **routeur triphasé** injecterait exactement **700W** dans le chauffe-eau, le **bilan** sera alors **nul** (ni conso, ni injection).
+***
+
 # Quid des onduleurs, micro-onduleurs ?
 Techniquement, un onduleur permet de transformer du courant continu (ce qui sort de chaque panneau par exemple) en courant alternatif.
 Pour une installation PV, on peut installer 2 types d'onduleur :
