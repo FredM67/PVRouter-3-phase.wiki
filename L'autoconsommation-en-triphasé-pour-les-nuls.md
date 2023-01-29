@@ -47,9 +47,9 @@ Prenons un exemple concret :
 * je consomme 500W sur L1.
 * je consomme 500W sur L2.
 * je consomme 300W sur L3.
-Nous avons donc un bilan au niveau compteur de : $$P_{totale} = \sum_{k=1}^3 P_k = 500 + 500 + (300 - 2000) = -700W$$
+Nous avons donc un bilan au niveau compteur de : $$P_{totale} = \sum_{k=1}^3 P_k = 500 + 500 + (300 - 2000) = \textcolor{green}{\text{-700W}}$$
 
-Si j'utilise un routeur monophasé dont la pince est sur L3, il verra alors : $$P = 300 - 2000 = -1700W$$
+Si j'utilise un routeur monophasé dont la pince est sur L3, il verra alors : $$P = 300 - 2000 = \textcolor{red}{\text{-1700W}}$$
 
 Mon chauffe-eau de 3000W est branché sur la phase L3, le routeur injecte donc 1700W dans le chauffe-eau.
 
