@@ -15,7 +15,12 @@ Les sorties du routeur devront être intercalées entre la sortie de la platine 
 
 Le schéma se trouve [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/sch%C3%A9ma%20ACI%20mono.jpg).
 
-## Modification à effectuer pour brancher la sortie du routeur
+## Routeur Mk2PVRouter et similaires
+Ces routeurs (mono ou tri) disposent de plusieurs circuits électriques indépendants :
+* alimentation du routeur
+* alimentation de la ou les charge(s).
+
+### Modification à effectuer pour brancher la sortie du routeur
 > **ALERTE SÉCURITÉ : Avant toutes manipulations sur l’appareil, il est impératif de couper l'alimentation de votre chauffe‑eau électrique au tableau électrique et de vérifier à l'aide d'un testeur de tension l’absence effective de tension aux bornes de la platine de puissance.  
 Dans le doute, couper le disjoncteur principal.**
 
@@ -36,6 +41,19 @@ Il conviendra de respecter les normes en vigueur :
 * les rallonges de câble DOIVENT être de section minimale **$2.5mm^2$**
 * il est vivement conseillé d'utiliser des borniers type "WAGO" et non des dominos "à l'ancienne" supportant **20A** minimum.
 * ne pas étamer les extrémités dénudées. Les borniers WAGO sont prévus pour les fils souples avec ou sans embout serti.
+
+## Routeurs type eddi, PVMate, ...
+Ces routeurs ne disposent que d'un seul circuit électrique.
+La ou les charges est/sont alimentée(s) directement par le routeur.
+
+### Modification à effectuer pour brancher la sortie du routeur
+> **ALERTE SÉCURITÉ : Avant toutes manipulations sur l’appareil, il est impératif de couper l'alimentation de votre chauffe‑eau électrique au tableau électrique et de vérifier à l'aide d'un testeur de tension l’absence effective de tension aux bornes de la platine de puissance.  
+Dans le doute, couper le disjoncteur principal.**
+
+Le schéma se trouve [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/CarteACI_Mono_Autre_Routeur.pdf).
+
+> **RAPPEL** :
+> je déconseille vivement à quiconque de modifier **physiquement** la platine de puissance. Cela peut être dangereux, c'est une **opération irréversible**, et dans tous les cas, il n'y aura plus **aucune garantie**.
 
 # Version triphasée
 ![Platine de puissance triphasée](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/carte-puissance-triphase-chauffe-eau-aci.jpg)
