@@ -3,6 +3,8 @@ Il n'est pas strictement nécessaire d'alimenter le routeur via un disjoncteur t
 
 Cependant, il est quand-même conseillé d'utiliser un disjoncteur tétrapolaire dédié. Il fera aussi office d'interrupteur pour éteindre le routeur pendant une période d'abscence par exemple.
 
+Le schéma est [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/Carte-m%C3%A8re.pdf).
+
 # Câblage des cartes de sorties
 > Les cartes de sorties sont électriquement indépendantes les uns des autres. Elles sont aussi totalement indépendantes de l'alimentation du routeur.
 
