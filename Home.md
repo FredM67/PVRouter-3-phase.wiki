@@ -10,7 +10,7 @@ L'Arduino n'étant pas un ordinateur, il est vivement recommandé d'activer uniq
 ## Autoconsommation en triphasé
 Vous voulez savoir comment l'autoconsommation en triphasé fonctionne ? C'est par [ici](L'autoconsommation-en-triphas%C3%A9-pour-les-nuls).
 
-## Particularité des chauffe-eaux ACI
+## Particularité des chauffe-eau ACI
 Votre chauffe-eau dispose d'une carte ACI.  
 **ATTENTION**, certaines modifications sont nécessaires ! Vous trouvez toutes les informations utiles [ici](Cartes-ACI-monophas%C3%A9e-et-triphas%C3%A9e).
 
