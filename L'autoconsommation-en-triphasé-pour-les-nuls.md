@@ -1,4 +1,4 @@
-_Ou comment s'y retrouver entre raccordement triphasé au réseau de distribution, installation PV mono/bi/triphasée, consommateur(s) mono(s)/triphasé(s), choix du routeur_
+_Ou comment s'y retrouver entre raccordement triphasé au réseau de distribution, installation PV mono/bi/triphasée, consommateur(s) mono(s)/triphasé(s), choix du routeur..._
 
 Votre **habitation** est **raccordée en triphasé au réseau de distribution** et vous souhaitez optimiser votre autoconsommation.
 Voici tous ce que vous devez savoir pour avoir les idées claires.
@@ -18,7 +18,9 @@ Ainsi, les installations inférieures à 6kWc peuvent être raccordées indiffé
 Tout l'art de l'autoconsommation est de consommer sa propre production électrique, et rien que sa production électrique, ni plus, ni moins.
 
 # Comment calculer le surplus en triphasé?
-> **ATTENTION** : ceci est valable pour la France et de nombreux autres pays mais pas partout. Dans certains pays, le surplus est évalué PAR PHASE.
+> **ATTENTION** : ceci est valable pour la France et de nombreux autres pays mais pas partout. Dans certains pays, le surplus est évalué **PAR PHASE**.
+
+> **INUTILE** de se tordre les neurones, ... inutile de se poser des questions métaphysiques style `oui, mais je n'ai pas de contrat de revente...`, cet article traduit pour le commun des mortels ce que la **loi définit** !
 
 Un compteur triphasé se comporte comme 3 sous-compteurs monophasés.
 Chaque sous-compteur calcule la puissance algébrique (positive pour consommation, négative pour injection) sur chaque phase, puis on fait la somme totale.
