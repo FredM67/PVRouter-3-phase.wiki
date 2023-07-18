@@ -35,7 +35,7 @@ Pour câbler la sortie du routeur monophasé/triphasé, il conviendra de couper 
 Une fois que les 3 fils rouges ont été coupés, on "insérera" la sortie du routeur.  
 Pour cela, nous aurons besoin de 2 borniers type WAGO avec au moins 4 pôles chacun :
 * dans le premier, en sortie de platine de puissance, nous y insérerons les 3 fils rouges provenant du connecteur blanc, ainsi qu'un nouveau fil (n'importe quelle couleur, ni bleu ni vert/jaune) qui sera branché à une borne du TRIAC.  
-* dans le 2ème bornier, nous y insérerons les 3 fils rouges allant à la résistance, ainsi qu'un autre fil (n'importe quelle couleur, ni bleu ni vert/jaune) provenant de la 2ème borne du TRIAC.
+* dans le 2<sup>ème</sup> bornier, nous y insérerons les 3 fils rouges allant à la résistance, ainsi qu'un autre fil (n'importe quelle couleur, ni bleu ni vert/jaune) provenant de la 2<sup>ème</sup> borne du TRIAC.
 
 Il conviendra de respecter les normes en vigueur :
 * les rallonges de câble DOIVENT être de section minimale **$2.5mm^2$**

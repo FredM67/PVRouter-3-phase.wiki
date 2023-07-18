@@ -34,7 +34,7 @@ L'affichage dans le Moniteur Série se présente de comme ceci :
 `P1`, `P2`, `P3` représentent les puissances moyennées sur 5 secondes sur chaque phase. `P` est la puissance totale moyenne totale sur 5 secondes.  
 Si j'étalonne la phase L1, alors P1 devra afficher la même valeur que celle affichée par le compteur pour cette même phase.
 
-#### Comment trouver le bon `f_powerCal` du 1er coup
+#### Comment trouver le bon `f_powerCal` du 1<sup>er</sup> coup
 Avant de télécharge le sketch d'étalonnage, je veille à définir les valeurs comme ceci :
 ```cpp
 constexpr float f_powerCal[NO_OF_PHASES]{0.05000f, 0.05000f, 0.05000f};
@@ -53,10 +53,10 @@ Cette méthode nécessite un appareil de mesure, type wattmètre ou un autre com
 > **ALERTE SÉCURITÉ** : Potentiellement, selon l'appareil utilisé, il faudra modifier le câblage électrique. Avant toutes manipulations, il est impératif de couper l'alimentation au tableau électrique et de vérifier à l'aide d'un testeur de tension l’absence effective de tension.  
 Dans le doute, couper le disjoncteur principal.
 
-Pour cette méthode, le simple simple sera d'utiliser le chauffe-eau lui-même comme appareil d'étalonnage. Sur le même principe que la 1ère méthode, on va brancher l'appareil de mesure sur la ligne du chauffe-eau ainsi que l'une des pinces du routeur.
+Pour cette méthode, le simple simple sera d'utiliser le chauffe-eau lui-même comme appareil d'étalonnage. Sur le même principe que la 1<sup>ère</sup> méthode, on va brancher l'appareil de mesure sur la ligne du chauffe-eau ainsi que l'une des pinces du routeur.
 > **ATTENTION** : la phase doit correspondre. Si j'étalonne la phase L1, le chauffe-eau DOIT être branché sur L1 et la pince du routeur DOIT être celle qui correspond à la phase L1.
 
-Selon que l'appareil affiche une puissance instantanée ou produit des flashs tous les Wh consommés, on appliquera la 1ère méthode.
+Selon que l'appareil affiche une puissance instantanée ou produit des flashs tous les Wh consommés, on appliquera la 1<sup>ère</sup> méthode.
 
 > **Chauffe-eau triphasé** : dans cette situation, on déplacera l'appareil de mesure sur chacune des phases, et on prendra la pince du routeur associée à la bonne phase. Il ne sera pas nécessaire de décâbler le chauffe-eau.
 
