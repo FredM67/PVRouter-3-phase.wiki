@@ -38,8 +38,8 @@ Dans cette configuration, on utilisera **3 sorties** du routeur.
 
 Dans ce cas de figure, il est **nécessaire** que l'appareil dispose d'un **thermostat tripolaire coupant les 3 phases**, ou **tétrapolaire coupant les 3 phases** et éventuellement le neutre.
 
-En temps normal, un schéma est gravé sur le boîtier du thermostat.
-![Boîtier d'un thermostat](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/Thermostat.png)
+En temps normal, un schéma est gravé sur le boîtier du thermostat.  
+![Boîtier d'un thermostat](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/Thermostat.png)  
 *Figure: Exemple de thermostat*
 
 En **rouge**, coupure de sécurité (remarquez le 'S' sur chaque contact) : les 3 phases sont coupées.
@@ -47,8 +47,8 @@ En **vert**, seules 2 phases sont coupées, L2 et L3.
 
 Ainsi ce thermostat n'est pas adéquate pour une configuration avec neutre.
 
-Le schéma ci-après correspond à un thermostat adéquate pour notre cas de figure :
-![Schéma thermostat tri complet](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/Thermostat_Tri_complet.png)
+Le schéma ci-après correspond à un thermostat adéquate pour notre cas de figure :  
+![Schéma thermostat tri complet](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/Thermostat_Tri_complet.png)  
 Le schéma montre clairement que les 3 phases sont coupées, que cela soit pour la température de consigne, comme pour la coupure de sécurité.
 
 
