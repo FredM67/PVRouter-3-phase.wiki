@@ -45,7 +45,7 @@ En temps normal, un schéma est gravé sur le boîtier du thermostat.
 En **rouge**, coupure de sécurité (remarquez le 'S' sur chaque contact) : les 3 phases sont coupées.
 En **vert**, seules 2 phases sont coupées, L2 et L3.
 
-Ainsi ce thermostat n'est pas adéquate pour une configuration avec neutre.
+Ainsi ce thermostat n'est pas adéquate pour une configuration avec neutre. Moyennant le rajout d'un contacteur **tétrapolaire** similaire à un contacteur HC/HP (par exemple Hager ESC425), il sera alors possible de rajouter un neutre en toute sécurité.
 
 Le schéma ci-après correspond à un thermostat adéquate pour notre cas de figure :  
 ![Schéma thermostat tri complet](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/Thermostat_Tri_complet.png)  
@@ -56,6 +56,7 @@ Schéma à venir...
 
 # Câblage des sorties-relais (sortie tout-ou-rien)
 > Le relais situé sur les cartes-relais utilisé est donné pour 10A ampères en 250V. Je déconseille **très fortement** d'utiliser ces relais pour commuter des charges.
+> Compte-tenu de la compacité du relais, son pouvoir de coupure sera très limité et son endurance dans le temps sera d'autant réduite que l'on commute des charges importantes.
 > Il est **très fortement** conseillé d'utiliser ces relais pour commander un autre relais prévu commuter de plus forts ampérages (commutateur Jour/Nuit par exemple).
 
 Ce type de sortie est adéquate pour tout type d'appareil, qu'il contienne de l'électronique ou pas. Typiquement, on utilisera une sortie-relais pour commuter une pompe à chaleur, une borne de recharge pour véhicule électrique, ...
