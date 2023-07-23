@@ -26,8 +26,8 @@ Plusieurs variantes sont regroupées [ici](https://github.com/FredM67/PVRouter-3
 ### Appareil triphasé sans neutre
 Dans cette configuration, on utilisera **2 sorties** du routeur.
 
-#### Thermostat mécanique triphasé et contacteur HC/HP
-Le schéma est [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/Thermostat_tri_HC.pdf)
+#### Thermostat mécanique triphasé SANS neutre et contacteur HC/HP
+Le schéma est [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/Thermostat_tri_HC.pdf) (1<sup>ère</sup> page)
 
 #### Carte ACI triphasée et contacteur HC/HP
 Le schéma est [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/CarteACI_tri_HC.pdf)
@@ -51,8 +51,7 @@ Le schéma ci-après correspond à un thermostat adéquate pour notre cas de fig
 ![Schéma thermostat tri complet](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/Thermostat_Tri_complet.png)  
 Le schéma montre clairement que les 3 phases sont coupées, que cela soit pour la température de consigne, comme pour la coupure de sécurité.
 
-
-Schéma à venir...
+Le schéma est [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/Thermostat_tri_HC.pdf) (2<sup>ème</sup> page)
 
 # Câblage des sorties-relais (sortie tout-ou-rien)
 > Le relais situé sur les cartes-relais utilisé est donné pour 10A ampères en 250V. Je déconseille **très fortement** d'utiliser ces relais pour commuter des charges.
