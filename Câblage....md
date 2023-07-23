@@ -60,7 +60,7 @@ Le schéma est [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/
 
 Ce type de sortie est adéquate pour tout type d'appareil, qu'il contienne de l'électronique ou pas. Typiquement, on utilisera une sortie-relais pour commuter une pompe à chaleur, une borne de recharge pour véhicule électrique, ...
 
-Schéma à venir...
+Le schéma est [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/SortieRelais.pdf)
 
 # Câblage autres routeurs
 Ces routeurs, type *eddie*, *Solic 200*, *PV Mate*, ... ne disposent pas de circuits indépendants.
