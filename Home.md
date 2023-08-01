@@ -15,7 +15,7 @@ Votre chauffe-eau dispose d'une carte ACI.
 **ATTENTION**, certaines modifications sont nécessaires ! Vous trouvez toutes les informations utiles [ici](Cartes-ACI-monophas%C3%A9e-et-triphas%C3%A9e).
 
 ## Câblage du routeur triphasé
-Vous avez construit votre propre routeur ou vous venez de recevoir le vôtre pré-assemblé, maintenant, il est heure de tout câbler, c'est par [ici](Câblage...).
+Vous avez construit votre propre routeur ou vous venez de recevoir le vôtre pré-assemblé, maintenant, il est l'heure de tout câbler, c'est par [ici](Câblage...).
 
 ## Étalonnage du routeur triphasé
 Vous avez construit votre propre routeur, les tests de base fonctionnent, il est temps maintenant d'étalonner le système, c'est par [ici](Étalonnage-du-routeur).
