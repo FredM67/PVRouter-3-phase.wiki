@@ -1,5 +1,5 @@
 # Bienvenue sur la Wiki du routeur triphasé
-> La plupart des informations sont également valables pour les routeurs monophasés.
+> La plupart des informations sont également valables pour les **routeurs monophasés**.
 
 Le hardware de ce routeur triphasé n'est ni plus ni moins que celui inventé par Robin Emley.  
 Les modifications concernent uniquement la partie logicielle.
