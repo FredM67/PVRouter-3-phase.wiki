@@ -63,6 +63,8 @@ Le schéma se trouve [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main
 ## Version NON KITABLE
 La platine de cette version est en générale bleue. Ici, le connecteur blanc n'a que 2 pôles.
 
+[<img alt="Platine de puissance monophasée NON KITABLE" src="https://github.com/FredM67/PVRouter-3-phase/blob/main/img/carte-puissance-mono-non-kitable-aci.jpg" width="50%">](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/carte-puissance-mono-non-kitable-aci.jpg)
+
 Schémas et photos à venir...
 
 # Version triphasée
