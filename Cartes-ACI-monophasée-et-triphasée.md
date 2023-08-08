@@ -14,7 +14,7 @@ Les sorties du routeur devront être intercalées entre la sortie de la platine 
 Il existe 2 versions de carte ACI monophasée. Techniquement parlant, elles sont équivalentes, seuls l'aspect et certains composants sont différents.
 
 ## Version KITABLE
-La platine de cette version est en général verte, ou rouge. On la reconnaît notamment au connecteur blanc qui a 5 pôles.
+La platine de cette version est en général verte. On la reconnaît notamment au connecteur blanc qui a 5 pôles.
 
 ![Platine de puissance monophasée KITABLE](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/carte-puissance-mono-verte-chauffe-eau-aci.jpg)
 
