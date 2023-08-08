@@ -11,16 +11,21 @@ Les sorties du routeur devront être intercalées entre la sortie de la platine 
 > je déconseille vivement à quiconque de modifier **physiquement** la platine de puissance. Cela peut être dangereux, c'est une **opération irréversible**, et dans tous les cas, il n'y aura plus **aucune garantie**.
 
 # Version monophasée
-![Platine de puissance monophasée](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/carte-puissance-mono-verte-chauffe-eau-aci.jpg)
+Il existe 2 versions de carte ACI monophasée. Techniquement parlant, elles sont équivalentes, seuls l'aspect et certains composants sont différents.
+
+## Version KITABLE
+La platine de cette version est en général verte, ou rouge. On la reconnaît notamment au connecteur blanc qui a 5 pôles.
+
+![Platine de puissance monophasée KITABLE](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/carte-puissance-mono-verte-chauffe-eau-aci.jpg)
 
 Le schéma se trouve [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/sch%C3%A9ma%20ACI%20mono.jpg).
 
-## Routeur Mk2PVRouter et similaires
+### Routeur Mk2PVRouter et similaires
 Ces routeurs (mono ou tri) disposent de plusieurs circuits électriques indépendants :
 * alimentation du routeur
 * alimentation de la ou les charge(s).
 
-### Modification à effectuer pour brancher la sortie du routeur
+#### Modification à effectuer pour brancher la sortie du routeur
 > **ALERTE SÉCURITÉ : Avant toutes manipulations sur l’appareil, il est impératif de couper l'alimentation de votre chauffe‑eau électrique au tableau électrique et de vérifier à l'aide d'un testeur de tension l’absence effective de tension aux bornes de la platine de puissance.  
 Dans le doute, couper le disjoncteur principal.**
 
@@ -42,11 +47,11 @@ Il conviendra de respecter les normes en vigueur :
 * il est vivement conseillé d'utiliser des borniers type "WAGO" et non des dominos "à l'ancienne" supportant **20A** minimum.
 * ne pas étamer les extrémités dénudées. Les borniers WAGO sont prévus pour les fils souples avec ou sans embout serti.
 
-## Routeurs type eddi, Solic 200, PVMate, ...
+### Routeurs type eddi, Solic 200, PVMate, ...
 Ces routeurs ne disposent que d'un seul circuit électrique.
 La ou les charges est/sont alimentée(s) directement par le routeur.
 
-### Modification à effectuer pour brancher la sortie du routeur
+#### Modification à effectuer pour brancher la sortie du routeur
 > **ALERTE SÉCURITÉ : Avant toutes manipulations sur l’appareil, il est impératif de couper l'alimentation de votre chauffe‑eau électrique au tableau électrique et de vérifier à l'aide d'un testeur de tension l’absence effective de tension aux bornes de la platine de puissance.  
 Dans le doute, couper le disjoncteur principal.**
 
@@ -54,6 +59,11 @@ Le schéma se trouve [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main
 
 > **RAPPEL** :
 > je déconseille vivement à quiconque de modifier **physiquement** la platine de puissance. Cela peut être dangereux, c'est une **opération irréversible**, et dans tous les cas, il n'y aura plus **aucune garantie**.
+
+## Version NON KITABLE
+La platine de cette version est en générale bleue. Ici, le connecteur blanc n'a que 2 pôles.
+
+Schémas et photos à venir...
 
 # Version triphasée
 ![Platine de puissance triphasée](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/carte-puissance-triphase-chauffe-eau-aci.jpg)
