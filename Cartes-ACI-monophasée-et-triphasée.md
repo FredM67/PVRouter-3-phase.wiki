@@ -61,7 +61,7 @@ Le schéma se trouve [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main
 > je déconseille vivement à quiconque de modifier **physiquement** la platine de puissance. Cela peut être dangereux, c'est une **opération irréversible**, et dans tous les cas, il n'y aura plus **aucune garantie**.
 
 ## Version NON KITABLE
-La platine de cette version est en générale bleue. Ici, le connecteur blanc n'a que 2 pôles.
+La platine de cette version est en général bleue. Ici, le connecteur blanc n'a que 2 pôles.
 
 [<img alt="Platine de puissance monophasée NON KITABLE" src="https://github.com/FredM67/PVRouter-3-phase/blob/main/img/carte-puissance-mono-non-kitable-aci.jpg" width="50%">](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/carte-puissance-mono-non-kitable-aci.jpg)
 
