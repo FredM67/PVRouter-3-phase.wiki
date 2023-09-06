@@ -1,7 +1,7 @@
 _Ou comment s'y retrouver entre raccordement triphasé au réseau de distribution, installation PV mono/bi/triphasée, consommateur(s) mono(s)/triphasé(s), choix du routeur..._
 
 Votre **habitation** est **raccordée en triphasé au réseau de distribution** et vous souhaitez optimiser votre autoconsommation.
-Voici tous ce que vous devez savoir pour avoir les idées claires.
+Voici tout ce que vous devez savoir pour avoir les idées claires.
 
 # Le triphasé, c'est quoi?
 La plupart des installations électriques en France sont en configuration "monophasée".
