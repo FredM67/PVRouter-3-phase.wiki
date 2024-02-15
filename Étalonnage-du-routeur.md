@@ -3,6 +3,8 @@
 Les composants électroniques ne sont jamais parfaits. Ils ont chacun des caractéristiques données accompagnées d'une tolérance. Les tolérances classiques sont de 5 ou 10%.
 Il convient donc d'étalonner chaque ligne de mesure afin que la somme finale soit la plus juste possible.
 
+> **Ligne de mesure** : ensemble des composants constituants la prise de mesure. Elle part de l'Arduino jusqu'à la pince ampèremétrique en passant par les résistances, connecteurs et les câbles.
+
 > **Pré-requis** : les pinces doivent être installées sur chaque phase correspondante par rapport à l'alimentation du routeur.
 Pour plus de détails, merci de consulter cette [page](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/HowToInstall.pdf).
 
