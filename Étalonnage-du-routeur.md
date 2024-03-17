@@ -37,7 +37,7 @@ L'affichage dans le Moniteur Série se présente de comme ceci :
 Si j'étalonne la phase L1, alors P1 devra afficher la même valeur que celle affichée par le compteur pour cette même phase.
 
 #### Comment trouver le bon `f_powerCal` du 1<sup>er</sup> coup
-Avant de télécharge le sketch d'étalonnage, je veille à définir les valeurs comme ceci :
+Avant de télécharger le sketch d'étalonnage, je veille à définir les valeurs comme ceci :
 ```cpp
 constexpr float f_powerCal[NO_OF_PHASES]{0.05000f, 0.05000f, 0.05000f};
 ```
