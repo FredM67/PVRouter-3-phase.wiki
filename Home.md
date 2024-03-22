@@ -1,21 +1,19 @@
 # Bienvenue sur la Wiki du routeur triphasé
 > La plupart des informations sont également valables pour les **routeurs monophasés**.
 
-Le hardware de ce routeur triphasé n'est ni plus ni moins que celui inventé par Robin Emley.  
-Les modifications concernent uniquement la partie logicielle.
+Ce routeur triphasé est basé sur le matériel inventé par Robin Emley, avec des modifications logicielles pour optimiser et clarifier le programme.  
 
-Le programme a été optimisé, rendu plus lisible, et de nombreuses fonctionnalités ont été rajoutées.  
-L'Arduino n'étant pas un ordinateur, il est vivement recommandé d'activer uniquement les fonctionnalités dont on a besoin.
+Des fonctionnalités supplémentaires ont été ajoutées, mais comme l'Arduino n'est pas un ordinateur, il est recommandé d'activer uniquement celles dont vous avez besoin.
 
 ## Autoconsommation en triphasé
-Vous voulez savoir comment l'autoconsommation en triphasé fonctionne ? C'est par [ici](L'autoconsommation-en-triphas%C3%A9-pour-les-nuls).
+Vous voulez savoir comment l'autoconsommation en triphasé fonctionne ? C'est par [ici](L'autoconsommation-en-triphas%C3%A9-pour-les-nuls).
 
-## Particularité des chauffe-eau ACI
-Votre chauffe-eau dispose d'une carte ACI.  
-**ATTENTION**, certaines modifications sont nécessaires ! Vous trouvez toutes les informations utiles [ici](Cartes-ACI-monophas%C3%A9e-et-triphas%C3%A9e).
+## Spécificités des chauffe-eau ACI
+Si votre chauffe-eau est équipé d'une carte ACI, attention, des modifications sont nécessaires !  
+Trouvez toutes les informations nécessaires [ici](Cartes-ACI-monophas%C3%A9e-et-triphas%C3%A9e).
 
 ## Câblage du routeur triphasé
-Vous avez construit votre propre routeur ou vous venez de recevoir le vôtre pré-assemblé, maintenant, il est l'heure de tout câbler, c'est par [ici](Câblage...).
+Que vous ayez construit votre propre routeur ou que vous ayez reçu le vôtre pré-assemblé, il est maintenant temps de procéder à l'installation. Pour cela, cliquez [ici](Câblage...).
 
 ## Étalonnage du routeur triphasé
-Vous avez construit votre propre routeur, les tests de base fonctionnent, il est temps maintenant d'étalonner le système, c'est par [ici](Étalonnage-du-routeur).
+Si vous avez construit votre propre routeur et que les tests de base sont concluants, il est temps de calibrer le système. Pour cela, cliquez [ici](Étalonnage-du-routeur).
