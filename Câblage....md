@@ -66,6 +66,6 @@ Le schéma est [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/
 Ces routeurs, type *eddie*, *Solic 200*, *PV Mate*, ... ne disposent pas de circuits indépendants.
 La ou les sorties sont alimentées via l'alimentation du routeur lui-même.
 
-Vous trouverez [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/CarteACI_Mono.pdf) le schéma de câblage pour un chauffe-eau avec carte ACI monophasée.
+Vous trouverez [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/CarteACI_Mono_Autre_Routeur.pdf) le schéma de câblage pour un chauffe-eau avec carte ACI monophasée.
 
 Dans tous les cas, se référer à la documentation fournie (ou pas) du routeur en question !
