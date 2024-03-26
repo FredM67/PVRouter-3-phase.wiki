@@ -55,7 +55,7 @@ La ou les charges est/sont alimentée(s) directement par le routeur.
 > **ALERTE SÉCURITÉ : Avant toutes manipulations sur l’appareil, il est impératif de couper l'alimentation de votre chauffe‑eau électrique au tableau électrique et de vérifier à l'aide d'un testeur de tension l’absence effective de tension aux bornes de la platine de puissance.  
 Dans le doute, couper le disjoncteur principal.**
 
-Le schéma se trouve [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/CarteACI_Mono_Autre_Routeur_Autre_Routeur.pdf).
+Le schéma se trouve [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/CarteACI_Mono_Autre_Routeur.pdf).
 
 > **RAPPEL** :
 > je déconseille vivement à quiconque de modifier **physiquement** la platine de puissance. Cela peut être dangereux, c'est une **opération irréversible**, et dans tous les cas, il n'y aura plus **aucune garantie**.
