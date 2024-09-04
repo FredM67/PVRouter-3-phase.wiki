@@ -126,6 +126,8 @@ Pour câbler les 2 sorties du routeur triphasé, il conviendra de couper les 2 f
 
 Une fois que les 2 fils rouges, à droite, et à gauche, ont été coupés, on "insérera" les sorties du routeur.
 
+Le schéma se trouve [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/CarteACI_tri_HC.pdf).
+
 Il conviendra de respecter les normes en vigueur :
 * les rallonges de câble DOIVENT être de section minimale **$2.5mm^2$**
 * il est vivement conseillé d'utiliser des borniers type "WAGO" et non des dominos "à l'ancienne" supportant **20A** minimum.
