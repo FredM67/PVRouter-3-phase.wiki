@@ -47,6 +47,8 @@ Il conviendra de respecter les normes en vigueur :
 * il est vivement conseillé d'utiliser des borniers type "WAGO" et non des dominos "à l'ancienne" supportant **20A** minimum.
 * ne pas étamer les extrémités dénudées. Les borniers WAGO sont prévus pour les fils souples avec ou sans embout serti.
 
+Le schéma de câblage est [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/HowToInstall.pdf).
+
 ### Routeurs type eddi, Solic 200, PVMate, ...
 Ces routeurs ne disposent que d'un seul circuit électrique.
 La ou les charges est/sont alimentée(s) directement par le routeur.
@@ -91,6 +93,8 @@ Il conviendra de respecter les normes en vigueur :
 * les rallonges de câble DOIVENT être de section minimale **$2.5mm^2$**
 * il est vivement conseillé d'utiliser des borniers type "WAGO" et non des dominos "à l'ancienne" supportant **20A** minimum.
 * ne pas étamer les extrémités dénudées. Les borniers WAGO sont prévus pour les fils souples avec ou sans embout serti.
+
+Le schéma de câblage est [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/HowToInstall.pdf).
 
 ### Routeurs type eddi, Solic 200, PVMate, ...
 Ces routeurs ne disposent que d'un seul circuit électrique.
