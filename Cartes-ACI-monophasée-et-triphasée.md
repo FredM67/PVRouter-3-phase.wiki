@@ -49,7 +49,7 @@ Il conviendra de respecter les normes en vigueur :
 
 Le schéma de câblage est [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/HowToInstall.pdf).
 
-### Routeurs type eddi, Solic 200, PVMate, ...
+### Routeurs type Arsun, eddi, Solic 200, PVMate, ...
 Ces routeurs ne disposent que d'un seul circuit électrique.
 La ou les charges est/sont alimentée(s) directement par le routeur.
 
@@ -96,7 +96,7 @@ Il conviendra de respecter les normes en vigueur :
 
 Le schéma de câblage est [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/HowToInstall.pdf).
 
-### Routeurs type eddi, Solic 200, PVMate, ...
+### Routeurs type Arsun, eddi, Solic 200, PVMate, ...
 Ces routeurs ne disposent que d'un seul circuit électrique.
 La ou les charges est/sont alimentée(s) directement par le routeur.
 
